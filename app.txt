@@ -1,3 +1,3 @@
 My App
-Status: started
+Status: admin page
 Login: enabled
