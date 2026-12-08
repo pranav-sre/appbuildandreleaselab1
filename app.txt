@@ -1,2 +1,3 @@
 My App
 Status: started
+Login: enabled
