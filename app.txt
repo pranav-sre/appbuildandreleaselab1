@@ -1,2 +1,3 @@
 My App
 Welcome to app
+Login: enabled
